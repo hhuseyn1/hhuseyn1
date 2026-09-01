@@ -1,9 +1,6 @@
 # Hi 👋 I am Huseyn.
 
 I am a **Backend Developer** focused on building scalable APIs, microservices, and distributed systems.
-
-I enjoy designing clean and reliable systems, learning new technologies, and sharing knowledge through teaching.
-
 ---
 
 ### ⚙️ Tech Stack
